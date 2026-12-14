@@ -7,23 +7,28 @@ redirect_from:
   - /about.html
 ---
 
-I am a third year PhD candidate at Yale University working with 
-[Prof. Abhishek Bhattacharjee](https://cs.yale.edu/homes/abhishek) in the 
-[Computer Systems Lab](https://csl.yale.edu/). Previously, I obtained my BS/MS 
-from the University of Michigan, where I worked with Prof. Baris Kasikci and 
-Prof. Tanvir Ahmed Khan.
+I am a fifth year PhD candidate in the [Computer Systems Lab](https://csl.yale.edu/) at Yale University 
+and a visiting PhD student at Princeton University, working with 
+[Prof. Abhishek Bhattacharjee](https://www.cs.princeton.edu/people/profile/abhattac). 
+Previously, I obtained my BS/MS from the University of Michigan, where I worked with 
+Prof. Baris Kasikci and Prof. Tanvir Ahmed Khan.
+
+I expect to graduate in 2027 and am **on the job market** for industry research, postdoc, and hardware architect roles.
 
 Research
 ======
 
-My research focuses on hardware-software co-design to create efficient and scalable brain-computer interfaces (BCIs) for both clinical treatment and scientific study.
-I develop theoretically-grounded frameworks for software scheduling and processor design which applies across a broad range of resource-constrained devices.
+My research focuses on design-space exploration and hardware-software co-design for energy-efficient accelerators. 
+I develop theoretically-grounded frameworks for software scheduling, processor design, and memory design, 
+using techniques from combinatorial optimization and graph theory. 
+These frameworks target signal processing, linear algebra, and other numerical kernels, 
+and apply across a broad range of resource-constrained devices.
 
-Currently, I am extending HALO, a flexible, low-power processing fabric for next-generation BCIs. 
-The HALO chip operates at sub-15 milliwatts to enable safe, permanent implantation while processing high-bandwidth neural signals. 
-My work involves synthesizing novel architectures that balance fast, real-time processing with minimal power consumption, for signal processing, machine learning, and new neuroscientific workloads.
+Currently, I apply this work to brain-computer interfaces (BCIs) for both clinical treatment and scientific study. 
+Implanted BCIs must process high-bandwidth neural signals in real time with minimal power consumption, which makes them a demanding target for accelerator design. 
+I am extending HALO, a flexible processing fabric for next-generation BCIs that operates at sub-15 milliwatts to enable safe, permanent implantation.
 
-My interdisciplinary work spans ethics, neuroscience, algorithms, computer architecture, compilers, and VLSI, bridging the gap between theory and practical system design. 
+My interdisciplinary work spans computer architecture, compilers, algorithms, VLSI, neuroscience, and ethics, bridging the gap between theory and practical system design. 
 Previously, I applied this co-design philosophy to profile-guided optimizations for data center applications.
 
 For more information about computer architecture and BCIs, 
@@ -32,6 +37,9 @@ watching the video on the HALO project [here](https://www.youtube.com/watch?v=ee
 
 News
 -----
+<span style="color:blue">[08/26]</span> Started as a visiting PhD student at Princeton University!  
+<span style="color:blue">[08/26]</span> Paper on [_Regulating Next-Generation BCIs_](https://doi.org/10.1007/s12152-026-09653-5) published in **Neuroethics**  
+<span style="color:blue">[06/26]</span> Returned to Texas Instruments for a second internship in the Kilby Labs AI Group!  
 <span style="color:blue">[06/25]</span> Started internship at Texas Instruments in the Kilby Labs AI Group on low-power AI        accelerators!  
 <span style="color:blue">[05/25]</span> Paper accepted into **SPAA '25** on [_Weighted Red-Blue Pebble Games_](https://meugur.github.io/files/wrbpg-spaa-25.pdf)  
 <span style="color:blue">[04/25]</span> [_Foresee_](https://meugur.github.io/files/foresee-embc-25.pdf) accepted into **EMBC '25**  

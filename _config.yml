@@ -11,7 +11,7 @@ title                    : "Muhammed Ugur"
 homepage                 : "Homepage"
 title_separator          : "-"
 name                     : &name "Muhammed Ugur"
-description              : &description "Researcher at University of Michigan"
+description              : &description "PhD candidate at Yale University working on computer architecture and brain-computer interfaces"
 url                      : https://meugur.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "meugur.github.io"
@@ -84,11 +84,12 @@ author:
   name             : "Muhammed Ugur"
   avatar           : "profile.jpg"
   bio              : " "
-  location         : "New Haven, CT"
+  location         : "New Haven / Princeton"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=TcBODj4AAAAJ&hl=en"
   email            : "muhammed.ugur@yale.edu"
+  email_princeton  : "mu2457@princeton.edu"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :

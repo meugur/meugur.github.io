@@ -8,14 +8,21 @@ author_profile: true
 <span style="color:blue">
 _Dataflow-Specific Algorithms for Resource-Constrained Scheduling and Memory Design_,
 </span>
-Abhishek Bhattacharjee, Quanquan C. Liu, Rajit Manohar, Raghavendra Pradyumna Pothukuchi, **Muhammed Ugur**,
-In Proceedings of the 37th ACM Symposium on Parallelism in Algorithms and Architectures (SPAA), July, 2025. (Listed Alphabetically) [[pdf]](https://meugur.github.io/files/wrbpg-spaa-25.pdf)
+Abhishek Bhattacharjee, Quanquan C. Liu, Rajit Manohar, Raghavendra Pradyumna Pothukuchi, **Muhammed Ugur**\*,
+In Proceedings of the 37th ACM Symposium on Parallelism in Algorithms and Architectures (SPAA), July, 2025. (Listed Alphabetically, Corresponding Author\*) [[pdf]](https://meugur.github.io/files/wrbpg-spaa-25.pdf)
 
 <span style="color:blue">
 _Foresee: A Modular and Open Framework to Explore Integrated Processing on Brain-Computer Interfaces_,
 </span>
 Aasmaan Yadav, Fernando Cuello Garcia, Alejandro Gonzalez, Bernardo Eilert Trevisan, Anna Xu, **Muhammed Ugur**, Abhishek Bhattacharjee, Raghavendra Pradyumna Pothukuchi,
 In Proceedings of the 47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), July, 2025. [[pdf]](https://meugur.github.io/files/foresee-embc-25.pdf)
+
+<span style="color:blue">
+_Distributed Brain-Computer Interfacing With a Networked Multiaccelerator Architecture_,
+</span>
+Raghavendra Pradyumna Pothukuchi, Karthik Sriram, Michal Gerasimiuk, **Muhammed Ugur**, Rajit Manohar, Anurag Khandelwal, Abhishek Bhattacharjee,
+IEEE Micro, Top Picks in Computer Architecture Issue, 44, (4), pages 106-115, July-August, 2024. [[doi]](https://doi.org/10.1109/mm.2024.3411881)  
+(**IEEE Micro Top Pick '24**)
 
 <span style="color:blue">
 _Leveraging NVMs for Neural Interface Coverage_,
@@ -40,8 +47,8 @@ In Proceedings of the 50th International Symposium on Computer Architecture (ISC
 <span style="color:blue">
 _Regulating Next-Generation Implantable Brain-Computer Interfaces: Recommendations for Ethical Development and Implementation_,
 </span>
-Renee Sirbu, Jessica Morley, Tyler Schroder, Raghavendra Pradyumna Pothukuchi, **Muhammed Ugur**, Abhishek Bhattacharjee, Luciano Floridi
-Pre-print, June, 2025 [[arXiv]](https://www.arxiv.org/abs/2506.12540) [[SSRN]](https://ssrn.com/abstract=5293145)
+Renée A. Sirbu, Jessica Morley, Tyler Schroder, Raghavendra Pradyumna Pothukuchi, **Muhammed Ugur**, Abhishek Bhattacharjee, Luciano Floridi,
+Neuroethics, 19, Article 37, August, 2026. [[doi]](https://doi.org/10.1007/s12152-026-09653-5) [[arXiv]](https://www.arxiv.org/abs/2506.12540) [[SSRN]](https://ssrn.com/abstract=5293145)
 
 <span style="color:blue">
 _Towards Forever Access for Implanted Brain-Computer Interfaces_,
