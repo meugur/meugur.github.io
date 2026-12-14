@@ -1,5 +1,6 @@
 ---
 title: "Publications"
+description: "Publications by Muhammed Ugur on accelerators, hardware-software co-design, brain-computer interfaces, and data center systems"
 permalink: /publications/
 author_profile: true
 ---
